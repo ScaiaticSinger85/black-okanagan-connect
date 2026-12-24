@@ -1,0 +1,2338 @@
+LOVABLE.DEV MEGA BUILD PROMPT
+Build a polished, modern, production-quality, mobile-first web platform centered on helping
+Black, African, Caribbean, Afro-diasporic people and the wider community in the
+Okanagan connect, discover, share, support one another, and build community.
+
+The platform should feel like a combination of:
+
+   •   Instagram
+   •   Facebook Groups
+   •   Eventbrite
+   •   LinkedIn Jobs
+   •   Yelp / Google Maps discovery
+   •   Meetup
+   •   A community resource directory
+   •   A local Black community bulletin board
+
+This should NOT feel like a basic directory website.
+
+It should feel like a living social network where people come back regularly to see what is
+happening in their community.
+
+For now, use the working name:
+
+
+Black Okanagan Connect
+Make the platform name easy to change globally later.
+
+The core idea is:
+
+Discover your community. Share your voice. Find your people.
+
+
+
+
+1. OVERALL PRODUCT VISION
+Create one centralized digital home for Black community life in the Okanagan.
+
+Someone should be able to visit this platform and answer questions such as:
+
+   •   What Black events are happening this weekend?
+   •   Where can I find African or Caribbean food?
+   •   What Black-owned restaurants or businesses are nearby?
+   •   Are there any professional networking events coming up?
+   •   What workshops are happening?
+   •   Are there jobs being shared by people in the community?
+   •   Are there resources for newcomers?
+   •   Where can Black students connect?
+   •   Where can Black professionals connect?
+   •   Are there African cultural organizations nearby?
+   •   What are people in the community currently talking about?
+   •   Can I ask the community a question?
+   •   Can I find people with similar interests?
+   •   Can I promote my event, business, class, organization, or service?
+   •   Can I share my experience at a restaurant or event?
+   •   Can I find volunteer opportunities?
+   •   Can I find organizations similar to Africans in Okanagan or community initiatives similar
+       to Mindstirr?
+   •   Can I find mentors, opportunities, cultural groups, or community programs?
+
+The platform should create the feeling:
+
+“If something is happening in the Black community in the Okanagan, I should be able to
+find it here.”
+
+
+
+
+2. TARGET USERS
+Design the platform for several types of users.
+
+Community Members
+
+People looking for:
+
+   •   friendships
+   •   events
+   •   food
+   •   community
+   •   conversations
+   •   resources
+   •   professional opportunities
+   •   recommendations
+   •   cultural connections
+
+Students
+
+Include users from:
+   •   UBC Okanagan
+   •   Okanagan College
+   •   other schools
+   •   international students
+   •   graduate students
+   •   recent graduates
+
+They may be looking for:
+
+   •   student events
+   •   mentors
+   •   jobs
+   •   housing resources
+   •   newcomer support
+   •   social connections
+   •   cultural groups
+
+Newcomers
+
+People who recently moved to:
+
+   •   Kelowna
+   •   West Kelowna
+   •   Vernon
+   •   Lake Country
+   •   Penticton
+   •   surrounding Okanagan communities
+
+Create an easy way for them to discover:
+
+   •   communities
+   •   food
+   •   services
+   •   newcomer resources
+   •   cultural organizations
+   •   events
+   •   professional networks
+
+Professionals
+
+Users interested in:
+
+   •   networking
+   •   career opportunities
+   •   mentorship
+   •   professional workshops
+   •   Black professional groups
+   •   entrepreneurship
+
+Business Owners
+
+Especially:
+
+   •   Black-owned businesses
+   •   African restaurants
+   •   Caribbean restaurants
+   •   caterers
+   •   barbers
+   •   hairstylists
+   •   photographers
+   •   artists
+   •   consultants
+   •   accountants
+   •   creatives
+   •   event planners
+   •   clothing businesses
+   •   beauty professionals
+   •   service providers
+
+Community Organizations
+
+Organizations should be able to create official profiles and post:
+
+   •   events
+   •   resources
+   •   announcements
+   •   workshops
+   •   volunteer opportunities
+   •   community initiatives
+
+Event Organizers
+
+They should be able to promote:
+
+   •   parties
+   •   networking events
+   •   cultural celebrations
+   •   dinners
+   •   conferences
+   •   workshops
+   •   student events
+   •   community gatherings
+   •   sports activities
+
+
+
+
+3. DESIGN DIRECTION
+The website must feel:
+
+   •   premium
+   •   energetic
+   •   culturally rich
+   •   modern
+   •   welcoming
+   •   youthful
+   •   professional
+   •   social
+   •   trustworthy
+   •   community-focused
+
+Avoid making it look like:
+
+   •   a government website
+   •   a nonprofit website from 2010
+   •   a generic WordPress directory
+   •   a boring corporate dashboard
+
+It should visually feel like a real technology startup.
+
+Use beautiful:
+
+   •   cards
+   •   imagery
+   •   subtle gradients
+   •   rounded corners
+   •   modern typography
+   •   microanimations
+   •   hover states
+   •   smooth transitions
+   •   excellent spacing
+   •   strong hierarchy
+
+Design mobile-first because many users will primarily access it through their phones.
+
+Create responsive layouts for:
+   •   phones
+   •   tablets
+   •   laptops
+   •   desktops
+
+
+
+
+4. BRANDING
+Create an energetic visual identity celebrating Black culture without relying on stereotypes.
+
+Use a sophisticated palette that can include:
+
+   •   warm neutrals
+   •   deep black / charcoal
+   •   cream
+   •   rich earth tones
+   •   subtle gold
+   •   energetic accent colours
+
+Do not make every element use Pan-African red/yellow/green.
+
+Use these colours intelligently as accents if appropriate.
+
+Typography should feel similar to premium modern social/community startups.
+
+The brand should communicate:
+
+Culture + Community + Opportunity + Connection.
+
+
+
+
+5. MAIN NAVIGATION
+Desktop navigation should include:
+
+   •   Home
+   •   Discover
+   •   Community
+   •   Events
+   •   Food
+   •   Businesses
+   •   Jobs
+   •   Classes & Workshops
+   •   Resources
+   •   Groups
+
+Include:
+
+   •   global search
+   •   notifications
+   •   messages
+   •   create button
+   •   profile avatar
+
+On mobile, create a familiar social app bottom navigation system.
+
+Example:
+
+Home | Discover | Create + | Community | Profile
+
+Use an expandable menu for additional categories.
+
+
+
+
+6. HOMEPAGE
+The homepage should instantly communicate the platform’s purpose.
+
+Hero headline example:
+
+
+Find Your Community in the Okanagan.
+Supporting text:
+
+Discover events, food, businesses, opportunities, resources and people across the Black
+community in the Okanagan.
+
+Buttons:
+
+Join the Community
+
+Explore What’s Happening
+
+Below the hero create dynamic sections.
+
+Happening This Week
+Horizontal event cards showing:
+
+   •   image
+   •   event name
+   •   date
+   •   time
+   •   location
+   •   category
+   •   attendee count
+
+Trending in the Community
+
+Show trending conversations/posts.
+
+Discover Black-Owned Businesses
+
+Business cards.
+
+Food You Should Try
+
+Feature African, Caribbean and Black-owned restaurants/food businesses.
+
+Jobs & Opportunities
+
+Show recent jobs.
+
+Workshops & Classes
+
+Show upcoming educational/community opportunities.
+
+New to the Okanagan?
+
+Special newcomer section:
+
+Just moved here? Start here.
+
+Include links to:
+
+   •   community organizations
+   •   events
+   •   cultural groups
+   •   newcomer resources
+   •   student resources
+   •   food
+   •   professional networks
+Community Spotlight
+
+Highlight:
+
+   •   members
+   •   organizations
+   •   businesses
+   •   artists
+   •   founders
+   •   community leaders
+
+Join the Conversation
+
+Show recent discussion posts.
+
+
+
+
+7. USER AUTHENTICATION
+Create full authentication.
+
+Support:
+
+   •   email signup
+   •   email login
+   •   forgot password
+   •   password reset
+   •   Google login if supported
+
+Signup onboarding should ask:
+
+Name
+
+Username
+
+Profile photo
+
+Location
+
+Options including:
+
+   •   Kelowna
+   •   West Kelowna
+   •   Vernon
+   •   Penticton
+   •   Lake Country
+   •   Other
+
+What brings you here?
+
+Allow multiple selection:
+
+   •   Community
+   •   Food
+   •   Events
+   •   Business
+   •   Networking
+   •   Jobs
+   •   Student Life
+   •   Professional Development
+   •   Culture
+   •   Arts
+   •   Sports
+   •   Entrepreneurship
+   •   Volunteering
+   •   Newcomer Support
+   •   Workshops
+   •   Friendship
+
+Use these interests to personalize the feed.
+
+
+
+
+8. USER PROFILES
+Create social-media-style profiles.
+
+Profile should contain:
+
+   •   profile image
+   •   cover image
+   •   full name
+   •   username
+   •   short biography
+   •   location
+   •   interests
+   •   occupation
+   •   organization / school
+   •   website
+    •   social links
+    •   join date
+    •   follower count
+    •   following count
+
+Buttons:
+
+    •   Follow
+    •   Message
+    •   Share Profile
+
+Profile tabs:
+
+    •   Posts
+    •   Events
+    •   Reviews
+    •   Saved
+    •   About
+
+Users should be able to edit their profiles.
+
+Add optional profile labels such as:
+
+    •   Student
+    •   Business Owner
+    •   Artist
+    •   Professional
+    •   Community Organizer
+    •   Entrepreneur
+    •   Newcomer
+
+Do not force people to disclose personal information.
+
+
+
+
+9. SOCIAL COMMUNITY FEED
+This is one of the MOST IMPORTANT features.
+
+Build a social feed similar to Instagram/Facebook.
+
+Users can create posts containing:
+
+    •   text
+    •   images
+   •     multiple images
+   •     links
+   •     event shares
+   •     business shares
+   •     restaurant shares
+   •     job shares
+
+Every post should display:
+
+   •     profile picture
+   •     user’s name
+   •     username
+   •     timestamp
+   •     optional location
+   •     post content
+   •     image/media
+   •     likes/reactions
+   •     comments
+   •     share button
+   •     save/bookmark button
+   •     three-dot menu
+
+Allow:
+
+Like
+
+Comment
+
+Reply to comments
+
+Share
+
+Bookmark / Save
+
+Report
+
+Delete own post
+
+Edit own post
+
+Users should be able to tag topics using hashtags.
+
+Examples:
+
+#Kelowna
+#AfricanFood
+
+#BlackProfessionals
+
+#UBCO
+
+#OkanaganEvents
+
+Hashtags should be clickable.
+
+
+
+
+10. FEED FILTERS
+At the top of the feed allow:
+
+   •      For You
+   •      Following
+   •      Latest
+   •      Trending
+   •      Events
+   •      Food
+   •      Jobs
+   •      Questions
+   •      Businesses
+
+Create personalized recommendations using user interests.
+
+
+
+
+11. CREATE POST EXPERIENCE
+Have a highly visible:
+
+
++ Create
+button.
+
+Opening it should present:
+
+What would you like to share?
+
+Options:
+   •   Post
+   •   Event
+   •   Business
+   •   Food Place
+   •   Job
+   •   Workshop
+   •   Resource
+   •   Question
+
+Each option should open the appropriate creation form.
+
+
+
+
+12. QUESTIONS & COMMUNITY
+DISCUSSIONS
+Allow users to ask questions.
+
+Examples:
+
+“Where can I get good Nigerian food in Kelowna?”
+
+“Any Black barbers you recommend?”
+
+“Who wants to play basketball this weekend?”
+
+“Does anyone know of accounting jobs available?”
+
+“Are there any events for African students?”
+
+Questions should support:
+
+   •   replies
+   •   likes
+   •   best/most helpful response
+   •   sharing
+   •   saving
+
+Add topic categories.
+
+
+
+
+13. EVENTS
+Create a complete Events section.
+
+Event types:
+
+   •    Community
+   •    Networking
+   •    Nightlife
+   •    Food
+   •    Cultural
+   •    Student
+   •    Professional
+   •    Sports
+   •    Arts
+   •    Music
+   •    Workshops
+   •    Conferences
+   •    Family
+   •    Religious / Faith Community
+   •    Volunteer
+   •    Business
+   •    Wellness
+
+Each event should have its own event detail page.
+
+Show:
+
+   •    event cover image
+   •    title
+   •    host
+   •    date
+   •    start/end time
+   •    location
+   •    map/location
+   •    description
+   •    price
+   •    external ticket link
+   •    categories
+   •    accessibility information
+   •    age requirements if applicable
+   •    attendees interested
+   •    attendees going
+
+Buttons:
+
+   •    Interested
+   •    Going
+   •   Share
+   •   Save
+   •   Add to Calendar
+
+Allow attendees to comment underneath events.
+
+Event organizers should be able to update their event.
+
+Include:
+
+Events Near You
+
+This Weekend
+
+Free Events
+
+Popular Events
+
+Upcoming
+
+Student Events
+
+Professional Events
+
+Calendar and card/list views.
+
+
+
+
+14. FOOD DISCOVERY
+Create a visually exciting Food section.
+
+Categories could include:
+
+   •   Nigerian
+   •   Ghanaian
+   •   Ethiopian
+   •   Eritrean
+   •   Caribbean
+   •   Jamaican
+   •   East African
+   •   West African
+   •   Southern
+   •   Fusion
+   •   Halal
+   •   Vegan
+   •   Bakery
+   •   Catering
+
+Each listing should show:
+
+   •   restaurant/business image
+   •   name
+   •   cuisine
+   •   rating
+   •   location
+   •   price range
+   •   delivery/takeout/dine-in options where available
+   •   community recommendation count
+
+Food listing page should include:
+
+   •   photos
+   •   description
+   •   cuisine
+   •   address
+   •   hours
+   •   contact information
+   •   website/social media
+   •   menu link
+   •   map
+   •   community reviews
+
+Users can:
+
+   •   rate
+   •   review
+   •   post photos
+   •   recommend dishes
+   •   comment
+   •   save
+   •   share
+
+Include a:
+
+
+What should I order?
+section where community members can recommend specific dishes.
+15. BLACK-OWNED BUSINESS
+DIRECTORY
+Build a comprehensive business discovery section.
+
+Categories:
+
+   •   Food
+   •   Beauty
+   •   Hair
+   •   Barber
+   •   Fashion
+   •   Photography
+   •   Creative Services
+   •   Accounting
+   •   Financial Services
+   •   Consulting
+   •   Real Estate
+   •   Technology
+   •   Fitness
+   •   Wellness
+   •   Event Services
+   •   Music
+   •   Art
+   •   Education
+   •   Professional Services
+   •   Home Services
+   •   Retail
+   •   Other
+
+Business cards should show:
+
+   •   logo/photo
+   •   business name
+   •   category
+   •   location
+   •   short description
+   •   rating
+   •   verified badge if applicable
+
+Business profile:
+    •      banner
+    •      logo
+    •      about
+    •      products/services
+    •      photos
+    •      contact
+    •      social links
+    •      website
+    •      hours
+    •      location
+    •      community reviews
+    •      posts
+    •      events
+
+Business owners should be able to:
+
+    •      claim a business
+    •      create business page
+    •      update information
+    •      post updates
+    •      promote events
+    •      post jobs
+
+
+
+
+16. JOBS & OPPORTUNITIES
+Build a job board.
+
+Jobs should contain:
+
+    •      job title
+    •      company
+    •      logo
+    •      location
+    •      remote/hybrid/in-person
+    •      employment type
+    •      salary if available
+    •      description
+    •      requirements
+    •      application deadline
+    •      application link
+    •      posted date
+
+Filters:
+   •   Full-Time
+   •   Part-Time
+   •   Internship
+   •   Student
+   •   Volunteer
+   •   Contract
+   •   Remote
+   •   Hybrid
+
+Allow users to:
+
+   •   save jobs
+   •   share jobs
+   •   report expired jobs
+
+Create a separate opportunities category for:
+
+   •   scholarships
+   •   grants
+   •   internships
+   •   mentorship
+   •   volunteer opportunities
+   •   competitions
+
+
+
+
+17. CLASSES & WORKSHOPS
+Create a learning section.
+
+Examples:
+
+   •   financial literacy workshops
+   •   tax workshops
+   •   professional development
+   •   entrepreneurship
+   •   art
+   •   cooking
+   •   dance
+   •   African language classes
+   •   technology
+   •   coding
+   •   networking
+   •   career development
+   •   fitness
+   •   cultural education
+
+Each workshop should include:
+
+   •   title
+   •   organizer
+   •   image
+   •   description
+   •   date
+   •   time
+   •   location
+   •   price
+   •   capacity
+   •   signup link
+   •   category
+
+Users can:
+
+   •   save
+   •   share
+   •   RSVP
+   •   comment
+   •   review afterward
+
+
+
+
+18. RESOURCES
+Build a searchable resource hub.
+
+Categories:
+
+Newcomer Resources
+
+Immigration Resources
+
+Student Resources
+
+Mental Health & Wellness
+
+Career Resources
+
+Financial Resources
+Housing
+
+Legal Resources
+
+Education
+
+Entrepreneurship
+
+Community Organizations
+
+Family Resources
+
+Youth Resources
+
+Scholarships
+
+Emergency Support
+
+Every resource should include:
+
+   •   title
+   •   organization
+   •   description
+   •   contact information
+   •   link
+   •   category
+   •   location if applicable
+   •   who it is intended for
+
+Make it extremely easy to search.
+
+Include a disclaimer where professional/legal/medical information is presented, making clear the
+platform itself is not providing professional advice.
+
+
+
+
+19. GROUPS
+Create Facebook-style community groups.
+
+Examples:
+
+   •   Africans in Kelowna
+   •   Black Students at UBCO
+   •    Black Professionals Okanagan
+   •    Black Entrepreneurs
+   •    African Food Lovers
+   •    Black Creatives Okanagan
+   •    Basketball & Sports
+   •    New to Kelowna
+   •    Parents & Families
+   •    Caribbean Community
+
+Groups should have:
+
+   •    group cover
+   •    description
+   •    member count
+   •    public/private status
+   •    moderators
+   •    group feed
+   •    group events
+   •    group resources
+
+Users can:
+
+   •    join
+   •    leave
+   •    post
+   •    comment
+   •    react
+
+Private groups require approval.
+
+
+
+
+20. ORGANIZATION PROFILES
+Community organizations should have their own special profile type.
+
+Show:
+
+   •    logo
+   •    banner
+   •    organization name
+   •    description
+   •    website
+   •    contact
+   •    location
+    •   social media
+    •   events
+    •   resources
+    •   posts
+    •   opportunities
+
+Organizations should be able to receive a:
+
+Verified Organization
+
+badge after administrator verification.
+
+
+
+
+21. DISCOVER PAGE
+Make Discover one of the most visually exciting pages.
+
+Include sections:
+
+Trending Today
+
+Happening Near You
+
+Popular Discussions
+
+Food You Need to Try
+
+New Businesses
+
+Upcoming Events
+
+Meet the Community
+
+Opportunities
+
+Workshops
+
+Community Organizations
+
+Hidden Gems
+
+Give users filters for:
+   •   location
+   •   distance
+   •   category
+   •   date
+   •   popularity
+
+
+
+
+22. SEARCH
+Build one powerful global search.
+
+Search across:
+
+   •   people
+   •   posts
+   •   events
+   •   restaurants
+   •   businesses
+   •   jobs
+   •   workshops
+   •   groups
+   •   organizations
+   •   resources
+
+When someone searches:
+
+“accounting”
+
+results could show:
+
+   •   accounting jobs
+   •   accountants/businesses
+   •   financial workshops
+   •   people interested in accounting
+   •   financial resources
+   •   community posts
+
+Create category tabs on search results.
+
+
+
+
+23. LOCATION FEATURES
+The platform is initially Okanagan-focused.
+
+Include major communities such as:
+
+   •   Kelowna
+   •   West Kelowna
+   •   Lake Country
+   •   Vernon
+   •   Penticton
+   •   Peachland
+   •   Summerland
+
+Allow users to filter content by location.
+
+Where useful, include interactive maps for:
+
+   •   food
+   •   businesses
+   •   events
+
+Design the data architecture so the platform can eventually expand to:
+
+   •   Vancouver
+   •   Calgary
+   •   Toronto
+   •   other Canadian cities
+
+Do not hard-code the entire application specifically to Kelowna.
+
+
+
+
+24. NOTIFICATIONS
+Create notification functionality.
+
+Notify users when:
+
+   •   someone likes their post
+   •   someone comments
+   •   someone replies
+   •   someone follows them
+   •   someone messages them
+   •   a group request is approved
+   •   an event they saved is approaching
+   •   an organization they follow creates an event
+Create notification badges.
+
+Allow notifications to be marked as read.
+
+
+
+
+25. DIRECT MESSAGING
+Build simple private messaging.
+
+Users can:
+
+   •   start conversations
+   •   send text messages
+   •   send post/event/business links
+   •   see timestamps
+   •   see unread messages
+
+Include block and report functionality.
+
+Design it so group messaging could be added later.
+
+
+
+
+26. FOLLOW SYSTEM
+Users should be able to follow:
+
+   •   people
+   •   businesses
+   •   organizations
+
+Following should influence their personalized feed.
+
+Show follower/following counts.
+
+
+
+
+27. SAVED CONTENT
+Create a Saved page.
+
+Allow users to bookmark:
+   •      posts
+   •      restaurants
+   •      businesses
+   •      events
+   •      jobs
+   •      resources
+   •      workshops
+
+Organize saved content into tabs.
+
+Potential future feature:
+
+custom collections such as:
+
+Places I Want to Try
+
+Career
+
+Weekend Plans
+
+
+
+
+28. REVIEWS AND RATINGS
+Users should be able to review:
+
+   •      restaurants
+   •      businesses
+   •      workshops
+   •      events where appropriate
+
+Rating:
+
+1–5 stars.
+
+Reviews can contain:
+
+   •      rating
+   •      written review
+   •      photos
+
+Other users can mark a review:
+
+Helpful
+Business owners should be able to respond.
+
+
+
+
+29. COMMUNITY SPOTLIGHT
+Create editorial-style community spotlights.
+
+Highlight:
+
+   •    entrepreneurs
+   •    students
+   •    creators
+   •    leaders
+   •    organizations
+   •    volunteers
+   •    professionals
+   •    community stories
+
+Design these like high-quality digital magazine profiles.
+
+
+
+
+30. TRENDING SYSTEM
+Create a Trending area based on engagement.
+
+Show:
+
+   •    trending discussions
+   •    trending events
+   •    popular food spots
+   •    popular businesses
+   •    popular hashtags
+
+Use engagement and recency rather than simple raw likes.
+
+
+
+
+31. CONTENT CREATION
+Users should be able to upload images.
+Include:
+
+    •   image preview
+    •   remove image
+    •   multiple images if possible
+    •   alt-text field for accessibility
+
+Use sensible file-size restrictions.
+
+
+
+
+32. ADMIN DASHBOARD
+Create a secure admin dashboard.
+
+Admin should be able to manage:
+
+Users
+
+    •   view
+    •   suspend
+    •   ban
+    •   verify
+
+Posts
+
+    •   review
+    •   remove
+    •   restore where supported
+
+Comments
+
+    •   remove
+
+Reports
+
+    •   review reports
+    •   resolve reports
+
+Events
+
+    •   approve featured events
+    •   remove fraudulent events
+Businesses
+
+   •   verify businesses
+   •   edit listings
+   •   handle business claims
+
+Organizations
+
+   •   verify organizations
+
+Jobs
+
+   •   review
+   •   mark expired
+
+Resources
+
+   •   add/edit/remove
+
+Featured Content
+
+Control homepage sections such as:
+
+   •   featured business
+   •   featured event
+   •   spotlight
+   •   featured post
+
+
+
+
+33. MODERATION & COMMUNITY
+SAFETY
+This is extremely important.
+
+Create Community Guidelines emphasizing:
+
+   •   respect
+   •   community safety
+   •   no hate speech
+   •   no harassment
+   •   no threats
+   •   no discrimination
+   •   no spam
+   •   no scams
+   •   no impersonation
+
+Users should be able to:
+
+   •   report posts
+   •   report comments
+   •   report profiles
+   •   report messages
+   •   block users
+
+Report reasons:
+
+   •   Harassment
+   •   Hate speech
+   •   Spam
+   •   Scam
+   •   False information
+   •   Inappropriate content
+   •   Impersonation
+   •   Other
+
+Blocked users should not be able to directly interact with the blocker.
+
+
+
+
+34. VERIFICATION
+Create badge types:
+
+Verified Organization
+
+Verified Business
+
+Potential future:
+
+Verified Community Leader
+
+Verification should ONLY be controlled by administrators.
+
+Do not automatically give badges.
+35. ACCESSIBILITY
+Target WCAG-friendly design.
+
+Include:
+
+   •   strong colour contrast
+   •   keyboard navigation
+   •   focus states
+   •   semantic HTML
+   •   labels on forms
+   •   alt text
+   •   responsive text sizing
+   •   accessible error states
+
+
+
+
+36. DATABASE
+Use Supabase if available.
+
+Create a thoughtful relational database.
+
+Potential tables:
+
+profiles
+
+   •   id
+   •   user_id
+   •   username
+   •   display_name
+   •   bio
+   •   avatar_url
+   •   cover_url
+   •   location
+   •   occupation
+   •   organization
+   •   website
+   •   created_at
+
+interests
+
+user_interests
+follows
+
+posts
+
+   •     id
+   •     author_id
+   •     content
+   •     location
+   •     created_at
+   •     updated_at
+
+post_media
+
+post_likes
+
+comments
+
+comment_likes
+
+bookmarks
+
+events
+
+event_attendees
+
+businesses
+
+business_categories
+
+business_reviews
+
+restaurants / food_places
+
+Alternatively use businesses with a food category if this creates a better relational model.
+
+jobs
+
+workshops
+
+resources
+
+organizations
+
+groups
+group_members
+
+group_posts
+
+notifications
+
+conversations
+
+conversation_members
+
+messages
+
+reports
+
+verification_requests
+
+hashtags
+
+post_hashtags
+
+Design the relationships properly and use UUID primary keys.
+
+Add timestamps to important tables.
+
+
+
+
+37. SECURITY
+Use Supabase Row Level Security.
+
+Users should only be able to:
+
+   •   edit their own profile
+   •   edit/delete their own posts
+   •   manage their own comments
+   •   access private messages they participate in
+   •   edit businesses they own/manage
+   •   manage groups they moderate
+
+Admins receive elevated permissions.
+
+Never expose sensitive credentials.
+
+Use environment variables.
+Validate and sanitize user-submitted data.
+
+
+
+
+38. REAL-TIME FEATURES
+If Supabase realtime is available, use it for:
+
+   •   notifications
+   •   messaging
+   •   new comments
+   •   engagement updates
+
+Avoid excessive refresh requirements.
+
+
+
+
+39. SAMPLE DATA
+Do NOT leave the interface empty.
+
+Seed realistic fictional demo data demonstrating every major feature.
+
+Create sample:
+
+   •   people
+   •   restaurants
+   •   businesses
+   •   community organizations
+   •   posts
+   •   events
+   •   jobs
+   •   workshops
+   •   resources
+   •   groups
+
+Make the demo feel like an active Okanagan community.
+
+Clearly mark invented/demo listings as sample data if there is any chance users could mistake
+them for real organizations or events.
+40. EMPTY STATES
+Every empty page needs a beautiful intentional empty state.
+
+Examples:
+
+No saved events:
+
+Your weekend plans are looking a little empty
+
+Discover Events
+
+No posts:
+
+Your community feed starts here. Follow people and groups to see what they’re sharing.
+
+No messages:
+
+Start a conversation with someone in your community.
+
+
+
+
+41. ONBOARDING
+After signup create a 4-step onboarding process.
+
+Step 1 — Welcome
+
+“Welcome to your community.”
+
+Step 2 — Select Interests
+
+Choose at least three.
+
+Step 3 — Choose Location
+
+Choose your Okanagan area.
+
+Step 4 — Discover People & Communities
+
+Recommend:
+
+   •   organizations
+   •    groups
+   •    businesses
+   •    people
+
+Then:
+
+
+Enter Your Community
+
+42. ENGAGEMENT FEATURES
+Use subtle gamification without making the platform childish.
+
+Examples:
+
+Community Contributor
+
+Local Explorer
+
+Event Regular
+
+Do NOT create meaningless follower-status competition.
+
+Recognition should encourage positive participation.
+
+
+
+
+43. COMMUNITY RECOMMENDATIONS
+Add recommendation features.
+
+Examples:
+
+
+Community Recommended
+For businesses/food places receiving strong community feedback.
+
+
+Popular This Week
+For trending locations.
+People Are Talking About This
+For highly active discussions.
+
+
+
+
+44. SHARE FUNCTIONALITY
+Users should be able to share platform content through:
+
+   •   copy link
+   •   WhatsApp
+   •   text/message
+   •   social platforms where possible
+
+Every content page should have clean shareable URLs.
+
+
+
+
+45. SEO
+Public pages such as:
+
+   •   businesses
+   •   events
+   •   restaurants
+   •   organizations
+   •   workshops
+   •   resources
+
+should be search-engine-friendly.
+
+Generate:
+
+   •   clean URLs
+   •   metadata
+   •   Open Graph images/data
+   •   proper page titles
+   •   descriptions
+
+Example:
+
+/events/afrobeats-summer-social
+instead of:
+
+/event?id=72847
+
+
+
+
+46. PRIVACY
+Allow users to control profile visibility where practical.
+
+Users should be able to:
+
+   •     block people
+   •     manage notification preferences
+   •     delete account
+   •     request account/data deletion
+
+Create placeholders/pages for:
+
+   •     Privacy Policy
+   •     Terms of Service
+   •     Community Guidelines
+
+
+
+
+47. COMMUNITY CALENDAR
+Create a consolidated community calendar.
+
+Allow:
+
+   •     month
+   •     week
+   •     list
+
+views.
+
+Users can filter by:
+
+   •     culture
+   •     student
+   •     professional
+   •     nightlife
+   •     workshops
+   •   networking
+   •   food
+   •   sports
+   •   family
+
+
+
+
+48. FEATURED WEEKEND GUIDE
+Create a highly engaging section:
+
+
+This Weekend in the Okanagan
+Automatically display upcoming Friday–Sunday:
+
+   •   events
+   •   food
+   •   activities
+   •   workshops
+
+This should become one of the platform’s signature discovery experiences.
+
+
+
+
+49. NEWCOMER MODE
+Create a special landing page:
+
+
+New to the Okanagan?
+Sections:
+
+Start Here
+
+Meet Your Community
+
+Find African & Caribbean Food
+
+Community Organizations
+
+Upcoming Events
+Student Communities
+
+Professional Networks
+
+Essential Resources
+
+Ask the Community
+
+Include a large CTA:
+
+Introduce Yourself
+
+Allow newcomers to make an introduction post.
+
+
+
+
+50. BUSINESS PROMOTION
+Create architecture for future monetization without requiring payments immediately.
+
+Potential future business options:
+
+   •   Featured Business
+   •   Sponsored Event
+   •   Promoted Job
+   •   Featured Workshop
+   •   Promoted Post
+
+Sponsored content must always be clearly labeled.
+
+Do not make the community feel overwhelmed with ads.
+
+
+
+
+51. FUTURE MONETIZATION
+ARCHITECTURE
+Architect the product so these can eventually be introduced:
+
+Free Community Account
+
+Business Account
+Organization Account
+
+Premium Business
+
+Possible premium features:
+
+   •   advanced analytics
+   •   promoted listings
+   •   featured events
+   •   recruitment posts
+   •   enhanced business page
+
+Do NOT lock essential community resources behind subscriptions.
+
+
+
+
+52. ANALYTICS FOR ORGANIZERS
+Eventually organizations/businesses should see:
+
+   •   page views
+   •   followers
+   •   post engagement
+   •   event views
+   •   saves
+   •   clicks
+
+Build the architecture with this future functionality in mind.
+
+
+
+
+53. UI COMPONENTS
+Create reusable components for:
+
+   •   Navbar
+   •   MobileNavbar
+   •   Sidebar
+   •   PostCard
+   •   CommentThread
+   •   ProfileCard
+   •   EventCard
+   •   BusinessCard
+   •   FoodCard
+   •   JobCard
+   •   WorkshopCard
+   •   ResourceCard
+   •   GroupCard
+   •   OrganizationCard
+   •   SearchBar
+   •   FilterPanel
+   •   Modal
+   •   CreateContentModal
+   •   NotificationPanel
+   •   MessageThread
+   •   ImageUploader
+   •   RatingStars
+   •   EmptyState
+   •   LoadingSkeleton
+
+Maintain consistency across the whole platform.
+
+
+
+
+54. MICROINTERACTIONS
+Make interactions feel polished.
+
+Examples:
+
+When liking a post:
+
+   •   animate the reaction slightly
+
+When saving:
+
+   •   animate bookmark
+
+When following:
+
+   •   update button immediately
+
+Use:
+
+   •   skeleton loaders
+   •   toast confirmations
+   •   optimistic UI where appropriate
+
+Do not overanimate.
+55. ERROR HANDLING
+Create clean error handling.
+
+Examples:
+
+We couldn’t load this right now. Try again.
+
+That event may have been removed.
+
+Please sign in to join this conversation.
+
+Never show raw backend/database errors to users.
+
+
+
+
+56. LOADING STATES
+Do not use blank white screens while data loads.
+
+Use skeleton cards matching:
+
+   •   posts
+   •   events
+   •   businesses
+   •   profiles
+
+
+
+
+57. MOBILE EXPERIENCE
+Treat mobile as a first-class product.
+
+Mobile should feel close to a native social app.
+
+Use:
+
+   •   sticky bottom navigation
+   •   touch-friendly controls
+   •   optimized images
+   •   swipe-friendly horizontal sections
+   •   full-screen content creation
+   •   compact navigation
+   •   responsive comments
+
+
+
+
+58. DESKTOP EXPERIENCE
+Desktop feed layout can use:
+
+Left Sidebar
+
+Navigation.
+
+Middle Column
+
+Main feed.
+
+Right Sidebar
+
+   •   upcoming events
+   •   trending topics
+   •   suggested groups
+   •   people to follow
+
+Similar to modern social networks.
+
+
+
+
+59. CORE USER JOURNEY
+A first-time visitor should be able to:
+
+   1. Land on homepage.
+   2. Immediately understand the purpose.
+   3. Browse public events/businesses/food.
+   4. Decide to create an account.
+   5. Select their interests.
+   6. Receive personalized recommendations.
+   7. Follow communities.
+   8. See personalized posts.
+   9. Comment on a discussion.
+   10. Save an event.
+   11. Discover a restaurant.
+   12. Join a group.
+   13. Return because the content regularly changes.
+
+Optimize the product around this journey.
+
+
+
+
+60. PROMOTER / GROWTH FEATURES
+Design this platform to be extremely shareable.
+
+Every event, restaurant, business and community discussion should be capable of becoming an
+entry point into the website.
+
+Create share previews that make someone receiving a link think:
+
+“I didn’t know there was a platform for this.”
+
+Include strategic CTAs such as:
+
+Know someone who needs to see this? Share it.
+
+Know a Black-owned business we’re missing? Add it.
+
+Hosting something? Add your event.
+
+New to the Okanagan? Introduce yourself.
+
+Know an opportunity? Share it with the community.
+
+
+
+
+61. COMMUNITY-FIRST COPYWRITING
+Avoid generic corporate language.
+
+Use warm human copy.
+
+Instead of:
+
+“View businesses”
+
+use:
+Support Black-owned businesses
+
+Instead of:
+
+“Events”
+
+occasionally use:
+
+What’s happening
+
+Instead of:
+
+“Create a post”
+
+use:
+
+Share with the community
+
+Instead of:
+
+“No results”
+
+use:
+
+Nothing here yet. Know something we’re missing? Add it to the community.
+
+The website should sound like it understands the people using it.
+
+
+
+
+62. IMPORTANT PRODUCT PRINCIPLE
+This platform is NOT only for consuming information.
+
+Every page should encourage participation.
+
+Users should regularly be invited to:
+
+   •   contribute
+   •   recommend
+   •   discuss
+   •   attend
+   •   follow
+   •   connect
+   •   share
+   •   support
+   •   create
+
+The value of the platform comes from the community itself.
+
+
+
+
+63. PRIMARY CTA SYSTEM
+Use consistent calls to action throughout the application:
+
+Join the Community
+
+Share With the Community
+
+Find Your People
+
+Discover What’s Happening
+
+Support Black-Owned
+
+Add Your Business
+
+Add an Event
+
+Ask the Community
+
+Share an Opportunity
+
+
+
+64. LANDING PAGE SOCIAL PROOF
+Create room for future statistics such as:
+
+2,500+ Community Members
+
+120+ Black-Owned Businesses
+
+50+ Events This Month
+
+30+ Community Organizations
+Do not present fake numbers as real.
+
+Use placeholder/demo states until actual metrics exist.
+
+
+
+
+65. COMMUNITY MISSION
+Create an About page around this idea:
+
+Black Okanagan Connect exists to make Black community life easier to discover.
+
+People should not have to hear about opportunities, businesses, organizations, events or
+resources purely through word of mouth.
+
+The platform brings those connections together into one digital community.
+
+
+
+
+66. PRODUCT EXPERIENCE STANDARD
+Everything should look intentional.
+
+No unfinished-feeling sections.
+
+No random components.
+
+No inconsistent spacing.
+
+No default browser-looking forms.
+
+No generic placeholder dashboards.
+
+Every page should feel like it belongs to the same professionally designed product.
+
+
+
+
+67. TECHNICAL REQUIREMENTS
+Use a modern stack appropriate for Lovable.
+
+Prefer:
+   •   React
+   •   TypeScript
+   •   Tailwind
+   •   Supabase
+   •   Supabase Auth
+   •   Supabase Storage
+   •   Supabase Realtime where valuable
+
+Use clean modular architecture.
+
+Create reusable services/hooks for data fetching.
+
+Use pagination/infinite scrolling for large social feeds.
+
+Optimize image delivery.
+
+Create indexes for commonly queried database fields.
+
+Avoid unnecessary database requests.
+
+
+
+
+68. PERFORMANCE
+Optimize for:
+
+   •   fast initial load
+   •   responsive mobile experience
+   •   lazy-loaded images
+   •   lazy-loaded routes where appropriate
+   •   cached common data where appropriate
+   •   compressed images
+
+Aim for strong Lighthouse performance.
+
+
+
+
+69. FINAL PRODUCT QUALITY
+Do not simply create static mockups.
+
+Implement actual working application flows wherever supported.
+
+Features should connect to the database rather than appearing functional only visually.
+Buttons should work.
+
+Forms should save data.
+
+Likes should persist.
+
+Comments should persist.
+
+Follows should persist.
+
+Bookmarks should persist.
+
+Profiles should persist.
+
+Events should persist.
+
+Businesses should persist.
+
+Authentication should work.
+
+Search and filtering should actually filter available data.
+
+If an advanced feature cannot be implemented immediately, build a clean extensible foundation
+for it instead of creating a broken button.
+
+
+
+
+70. BUILD PRIORITY
+When implementing, prioritize these features first while still creating the architecture for the
+complete platform:
+
+Tier 1 — Essential
+
+   1. Authentication
+   2. User profiles
+   3. Social feed
+   4. Posts
+   5. Likes
+   6. Comments/replies
+   7. Follows
+   8. Events
+   9. Food/restaurants
+   10. Business directory
+   11. Jobs
+   12. Workshops
+   13. Resources
+   14. Search
+   15. Saved content
+   16. Notifications
+   17. Responsive mobile design
+   18. Admin moderation
+
+Tier 2 — Community Expansion
+
+   19. Groups
+   20. Direct messaging
+   21. Reviews
+   22. Organization accounts
+   23. Maps
+   24. Trending
+   25. Recommendation system
+   26. Community calendar
+   27. Newcomer experience
+
+Tier 3 — Growth
+
+   28. Business analytics
+   29. Sponsored listings
+   30. Premium business accounts
+   31. Advanced personalized recommendations
+   32. City expansion
+
+
+
+
+71. FINAL INSTRUCTION TO LOVABLE
+Approach this as though you are the founding product designer, UX designer and senior full-
+stack engineer for a venture-backed startup.
+
+Do not build a generic community directory.
+
+Build a platform people can belong to.
+
+It should feel like the digital home of Black community life in the Okanagan.
+
+The five pillars of the product are:
+
+
+CONNECT
+Meet people and build relationships.
+
+
+DISCOVER
+Find events, food, businesses and experiences.
+
+
+GROW
+Discover jobs, workshops, mentorship and opportunities.
+
+
+SHARE
+Post, comment, recommend and contribute.
+
+
+BELONG
+Create a stronger sense of community.
+
+When making product decisions that are not explicitly covered above, prioritize:
+
+   1.   Community
+   2.   Simplicity
+   3.   Discoverability
+   4.   Safety
+   5.   Mobile usability
+   6.   Participation
+   7.   Trust
+   8.   Scalability
+
+The finished application should make a new user think:
+
+
+“How did this not already exist?”
+
